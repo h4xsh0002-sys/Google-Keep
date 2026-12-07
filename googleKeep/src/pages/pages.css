@@ -1,0 +1,118 @@
+.mid{
+    text-align: center;
+    color: #9aa0a6;
+    font-family: "Google Sans", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  width: 55%;
+  margin-left: 22%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 0;
+}
+#in{
+    color:#37383b;
+    width: 100px;
+     height: 200px;
+     padding: 0;
+     
+     margin-left: 43%;
+}
+.form{
+  justify-content: center;
+  margin-left: 31%;
+  border: none;
+  background-color: #313235;
+  color: #ffffff;
+  font-family: "Google Sans", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  width: 25%;
+  height: 150px;
+}
+#ip{
+  border: none;
+  font-size: 15px;
+  font-weight: 400;
+  font-family: Roboto, Arial, sans-serif;
+  width: 150px;
+  height: 30px;
+  background-color: #313235;
+}
+.im{
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 5%;
+  height: 50px;
+  padding-top: 10px;
+  background-color: #313235;
+   border-bottom: 1px solid #ccc;
+}
+#ed{
+  height: 50px;
+  padding-top: 20px;
+  padding-left: 10px;
+  background-color: #313235;
+}
+
+#fif{
+  margin-top: 6px;
+  height: 15px;
+  width: 15px;
+  background-color: #313235;
+}
+.btun{
+  padding-top: 8px;
+  padding-left: 250px;
+  background-color: #313235;
+}
+#btn{
+  font-family: "Google Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: medium;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  width: 70px;
+  height: 30px;
+  background-color: #313235;
+}
+#btn:hover{
+  background-color:#37383b;
+}
+.trash{
+    text-align: center;
+    color: #9aa0a6;
+    font-family: "Google Sans", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  width: 55%;
+  height: auto;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  padding: 10px;
+}
+
+#para{
+  color: #ffffff;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 17px;
+  font-style: italic;
+}
+.trsh{
+  height: 250px;
+}
+#tr{
+  font-size: 22px;
+}
+#trash-icon{
+  color: #37383b;
+  margin-bottom: 2%;
+  height: 100px;
+  width: 150px;
+}
