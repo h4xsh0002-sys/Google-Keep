@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# environment variables (database password lives here)
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
